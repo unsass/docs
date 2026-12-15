@@ -15,26 +15,7 @@ produce the same `var()` call.
 
 ## Install
 
-::: code-group
-
-```sh [npm]
-npm install @unsass/var
-```
-
-```sh [yarn]
-yarn add @unsass/var
-```
-
-```sh [pnpm]
-pnpm add @unsass/var
-```
-
-:::
-
-::: warning Requirement
-Var builds on [`@unsass/string`](/string/getting-started) (installed automatically) and requires a Dart Sass compiler
-**`>= 1.95.0`**.
-:::
+<!-- @install var -->
 
 ## Basic usage
 

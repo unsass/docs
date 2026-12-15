@@ -15,26 +15,7 @@ Because `em` is relative to the font size of the current element (or its parent)
 
 ## Install
 
-::: code-group
-
-```sh [npm]
-npm install @unsass/em
-```
-
-```sh [yarn]
-yarn add @unsass/em
-```
-
-```sh [pnpm]
-pnpm add @unsass/em
-```
-
-:::
-
-::: warning Requirement
-Em builds on [`@unsass/css`](/css/getting-started) and `@sass-collective/strip-unit` (installed automatically) and
-relies on the modern Sass `if()` syntax through `@unsass/css`, so a Dart Sass compiler **`>= 1.95.0`** is required.
-:::
+<!-- @install em -->
 
 ## Basic usage
 

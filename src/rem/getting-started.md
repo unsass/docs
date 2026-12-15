@@ -15,26 +15,7 @@ baseline for the whole project.
 
 ## Install
 
-::: code-group
-
-```sh [npm]
-npm install @unsass/rem
-```
-
-```sh [yarn]
-yarn add @unsass/rem
-```
-
-```sh [pnpm]
-pnpm add @unsass/rem
-```
-
-:::
-
-::: warning Requirement
-Rem builds on [`@unsass/css`](/css/getting-started) and `@sass-collective/strip-unit` (installed automatically) and
-relies on the modern Sass `if()` syntax through `@unsass/css`, so a Dart Sass compiler **`>= 1.95.0`** is required.
-:::
+<!-- @install rem -->
 
 ## Basic usage
 

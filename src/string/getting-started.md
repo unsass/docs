@@ -15,26 +15,7 @@ It also forwards the Sass built-in [`sass:string`](https://sass-lang.com/documen
 
 ## Install
 
-::: code-group
-
-```sh [npm]
-npm install @unsass/string
-```
-
-```sh [yarn]
-yarn add @unsass/string
-```
-
-```sh [pnpm]
-pnpm add @unsass/string
-```
-
-:::
-
-::: warning Requirement
-String builds on [`@unsass/types`](/types/getting-started) (installed automatically) and requires a Dart Sass compiler
-**`>= 1.95.0`**.
-:::
+<!-- @install string -->
 
 ## Basic usage
 

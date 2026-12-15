@@ -15,26 +15,7 @@ define a variable or read it back as `var()`.
 
 ## Install
 
-::: code-group
-
-```sh [npm]
-npm install @unsass/css
-```
-
-```sh [yarn]
-yarn add @unsass/css
-```
-
-```sh [pnpm]
-pnpm add @unsass/css
-```
-
-:::
-
-::: warning Requirement
-CSS builds on `@unsass/utilities` (installed automatically) and relies on the modern Sass `if()` syntax, so a Dart
-Sass compiler **`>= 1.95.0`** is required.
-:::
+<!-- @install css -->
 
 ## Basic usage
 

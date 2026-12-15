@@ -15,25 +15,7 @@ functions and mixins.
 
 ## Install
 
-::: code-group
-
-```sh [npm]
-npm install @unsass/types
-```
-
-```sh [yarn]
-yarn add @unsass/types
-```
-
-```sh [pnpm]
-pnpm add @unsass/types
-```
-
-:::
-
-::: warning Requirement
-Types requires a Dart Sass compiler **`>= 1.95.0`**.
-:::
+<!-- @install types -->
 
 ## Basic usage
 

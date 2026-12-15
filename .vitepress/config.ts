@@ -2,6 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { defineConfig } from 'vitepress';
 import baseConfig, { ffTransformPageData } from '@frontfactory/vitepress-theme/config';
+import { expandPackageBlocks } from './packages.ts';
 
 const description = 'A suite of small, dependency-free Sass utilities. Install only what you need.';
 const hostname = 'https://unsass.dev';
@@ -132,7 +133,7 @@ export default defineConfig({
             ? [['link', { rel: 'preload', href: font, as: 'font', type: 'font/woff2', crossorigin: '' }]]
             : [];
     },
-    transformPageData(pageData, ctx) {
+    async transformPageData(pageData, ctx) {
         const path = pageData.relativePath
             .replace(/index\.md$/, '')
             .replace(/\.md$/, '');
@@ -192,8 +193,20 @@ export default defineConfig({
             ['meta', { name: 'twitter:description', content: desc }]
         );
 
-        // Overriding the hook drops the theme's own: call it so "Copy as Markdown" gets the source.
-        return ffTransformPageData(pageData, ctx);
+        // Overriding the hook drops the theme's own: call it so "Copy as Markdown" gets the source,
+        // with the package directives expanded as on the page.
+        const ff = await ffTransformPageData(pageData, ctx);
+
+        return ff?.ffMarkdown ? { ffMarkdown: expandPackageBlocks(ff.ffMarkdown) } : ff;
+    },
+    markdown: {
+        config(md) {
+            // `<!-- @install <slug> -->` becomes the install code group and requirement callout,
+            // built from the package's published manifest.
+            md.core.ruler.before('normalize', 'unsass-packages', (state) => {
+                state.src = expandPackageBlocks(state.src);
+            });
+        }
     },
     themeConfig: {
         logo: {

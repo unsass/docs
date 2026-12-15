@@ -15,27 +15,7 @@ programmatically instead of written by hand.
 
 ## Install
 
-::: code-group
-
-```sh [npm]
-npm install @unsass/selector
-```
-
-```sh [yarn]
-yarn add @unsass/selector
-```
-
-```sh [pnpm]
-pnpm add @unsass/selector
-```
-
-:::
-
-::: warning Requirement
-Selector builds on [`@unsass/string`](/string/getting-started) and [`@unsass/types`](/types/getting-started)
-(installed automatically) and relies on the modern Sass `if()` syntax, so a Dart Sass compiler **`>= 1.95.0`** is
-required.
-:::
+<!-- @install selector -->
 
 ## Basic usage
 

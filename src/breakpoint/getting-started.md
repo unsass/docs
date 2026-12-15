@@ -16,25 +16,7 @@ semantics across your stylesheets without duplicating raw pixel values.
 
 ## Install
 
-::: code-group
-
-```sh [npm]
-npm install @unsass/breakpoint
-```
-
-```sh [yarn]
-yarn add @unsass/breakpoint
-```
-
-```sh [pnpm]
-pnpm add @unsass/breakpoint
-```
-
-:::
-
-::: warning Requirement
-Breakpoint relies on the modern Sass `if()` syntax, so a Dart Sass compiler **`>= 1.95.0`** is required.
-:::
+<!-- @install breakpoint -->
 
 ## Basic usage
 
