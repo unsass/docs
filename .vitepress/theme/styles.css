@@ -1,27 +1,37 @@
 /* ============================================================================================= */
 /*                                        UNSASS — THEME                                          */
-/*  Rebrands @frontfactory/vitepress-theme with the UnSass accent (slate blue #6a89a7) and display */
-/*  font. Every value is a --ff-* custom property — see the theme's README for the full list.     */
+/*  Rebrands @frontfactory/vitepress-theme with the UnSass colours (electric violet #7c5cff to    */
+/*  pink #ff5ca8) and display font. Every value is a --ff-* custom property — see the theme's     */
+/*  README for the full list.                                                                     */
 /* ============================================================================================= */
 
-/* #6a89a7 is the brand colour (logo, favicon, og-image). On the light paper it only reaches 3.5:1,  */
-/* so text and buttons use a darker shade of the same hue to pass WCAG AA (4.74:1; white on it      */
-/* 4.95:1); hover goes darker still. The dark theme's tint already clears 8.8:1.                    */
+/* #7c5cff and #ff5ca8 are the brand pair (logo, favicon, og-image). On the light paper the violet */
+/* only reaches 3.85:1, so text and buttons use a deeper shade of it to pass WCAG AA (5.89:1;      */
+/* white on it 6.65:1); hover goes deeper still. The dark theme's tint clears 8.3:1.               */
+/* --unsass-accent-pink is site-only: the pink end of the brand, shaded to stay legible as text.   */
 :root {
-    --ff-color-accent: #56738f;
-    --ff-color-accent-hover: #4f6a85;
-    --ff-color-accent-soft: rgba(106, 137, 167, 0.09);
-    --ff-color-accent-glow: rgba(106, 137, 167, 0.16);
+    --ff-color-accent: #5b3fd9;
+    --ff-color-accent-hover: #4a2fc4;
+    --ff-color-accent-contrast: #fff;
+    --ff-color-accent-soft: rgb(124 92 255 / 0.09);
+    --ff-color-accent-glow: rgb(124 92 255 / 0.18);
 
     --ff-font-display: 'Montserrat Variable', ui-sans-serif, system-ui, sans-serif;
+
+    /* The theme ships the two hero washes off; the brand wants them on. */
+    --ff-hero-glow-opacity: 1;
+
+    --unsass-accent-pink: #c2185b;
 }
 
 .dark {
-    --ff-color-accent: #9fb4c9;
-    --ff-color-accent-hover: #b7c8d9;
-    --ff-color-accent-contrast: #06121e;
-    --ff-color-accent-soft: rgba(159, 180, 201, 0.13);
-    --ff-color-accent-glow: rgba(159, 180, 201, 0.2);
+    --ff-color-accent: #b3a1ff;
+    --ff-color-accent-hover: #c9bcff;
+    --ff-color-accent-contrast: #120b2b;
+    --ff-color-accent-soft: rgb(179 161 255 / 0.13);
+    --ff-color-accent-glow: rgb(179 161 255 / 0.22);
+
+    --unsass-accent-pink: #ff8fc4;
 }
 
 /* Feature cards: the icon reads too small next to the numbered index — match its 2rem size.     */
@@ -33,4 +43,10 @@
 .ff-theme .ff-feature-icon svg {
     width: 2rem;
     height: 2rem;
+}
+
+/* Hovered cards take the pink end of the brand on their index, so the grid answers the pointer  */
+/* in both brand colours.                                                                         */
+.ff-theme .ff-feature-linked:hover .ff-feature-index::before {
+    color: var(--unsass-accent-pink);
 }

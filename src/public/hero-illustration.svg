@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440" fill="none">
     <defs>
         <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-            <stop offset="0" stop-color="#7f9cb8" stop-opacity="0.55" />
-            <stop offset="1" stop-color="#56738f" stop-opacity="0" />
+            <stop offset="0" stop-color="#a48bff" stop-opacity="0.55" />
+            <stop offset="1" stop-color="#ff5ca8" stop-opacity="0" />
         </radialGradient>
         <radialGradient id="fade" cx="50%" cy="50%" r="50%">
             <stop offset=".35" stop-color="#fff" />
@@ -15,6 +15,11 @@
         <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
             <stop offset="0" stop-color="#fff" stop-opacity="0.35" />
             <stop offset=".5" stop-color="#fff" stop-opacity="0" />
+        </linearGradient>
+        <!-- Logo tiles on the top plate: the brand gradient, violet to pink -->
+        <linearGradient id="brand" x1="-44" y1="-44" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#7c5cff" />
+            <stop offset="1" stop-color="#ff5ca8" />
         </linearGradient>
         <!-- Right half of the plate: its edge and underside take the darker shade -->
         <clipPath id="right"><rect x="0" y="-500" width="500" height="1000" /></clipPath>
@@ -33,21 +38,21 @@
     <!-- Dotted grid, fading out toward the edges -->
     <rect width="440" height="440" fill="url(#dots)" mask="url(#dotmask)" />
 
-    <!-- Accent glow behind the stack, plus rings on the ground plane -->
+    <!-- Brand glow behind the stack, plus rings on the ground plane -->
     <circle cx="220" cy="215" r="150" fill="url(#glow)" filter="url(#soft)" />
-    <ellipse cx="220" cy="318" rx="165" ry="95" stroke="#6a89a7" stroke-opacity=".55" stroke-dasharray="2 5" />
-    <ellipse cx="220" cy="318" rx="120" ry="69" stroke="#6a89a7" stroke-opacity=".3" />
+    <ellipse cx="220" cy="318" rx="165" ry="95" stroke="#7c5cff" stroke-opacity=".55" stroke-dasharray="2 5" />
+    <ellipse cx="220" cy="318" rx="120" ry="69" stroke="#ff5ca8" stroke-opacity=".4" />
 
-    <!-- Plates, bottom to top: the packages, crowned by the logo -->
+    <!-- Plates, bottom to top: the packages, violet to pink, crowned by the logo -->
     <g transform="translate(220 282)">
         <g>
             <rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(10 18) matrix(1 .5 -1 .5 0 0)" fill="#000" opacity="0.18" filter="url(#blur)"/>
-            <rect x="-141.8" y="0" width="141.8" height="8" fill="#a4b6c7"/>
-            <rect x="0" y="0" width="141.8" height="8" fill="#8aa2b9"/>
-            <rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#a4b6c7"/>
-            <g clip-path="url(#right)"><rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#8aa2b9"/></g>
+            <rect x="-141.8" y="0" width="141.8" height="8" fill="#a996ff"/>
+            <rect x="0" y="0" width="141.8" height="8" fill="#8d75fb"/>
+            <rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#a996ff"/>
+            <g clip-path="url(#right)"><rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#8d75fb"/></g>
             <g transform="matrix(1 .5 -1 .5 0 0)">
-                <rect x="-75" y="-75" width="150" height="150" rx="14" fill="#d0d8e0" stroke="#abbccb" stroke-width="1.25"/>
+                <rect x="-75" y="-75" width="150" height="150" rx="14" fill="#c9bdff" stroke="#b3a3f7" stroke-width="1.25"/>
                 <rect x="-75" y="-75" width="150" height="150" rx="14" fill="url(#sheen)"/>
                 
             </g>
@@ -56,42 +61,42 @@
     <g transform="translate(220 230)">
         <g>
             <rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(10 18) matrix(1 .5 -1 .5 0 0)" fill="#000" opacity="0.18" filter="url(#blur)"/>
-            <rect x="-141.8" y="0" width="141.8" height="8" fill="#b0bfce"/>
-            <rect x="0" y="0" width="141.8" height="8" fill="#96abbf"/>
-            <rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#b0bfce"/>
-            <g clip-path="url(#right)"><rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#96abbf"/></g>
+            <rect x="-141.8" y="0" width="141.8" height="8" fill="#cfa6f2"/>
+            <rect x="0" y="0" width="141.8" height="8" fill="#b98ae6"/>
+            <rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#cfa6f2"/>
+            <g clip-path="url(#right)"><rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#b98ae6"/></g>
             <g transform="matrix(1 .5 -1 .5 0 0)">
-                <rect x="-75" y="-75" width="150" height="150" rx="14" fill="#dbe1e6" stroke="#abbccb" stroke-width="1.25"/>
+                <rect x="-75" y="-75" width="150" height="150" rx="14" fill="#e6cdfb" stroke="#d2b2ef" stroke-width="1.25"/>
                 <rect x="-75" y="-75" width="150" height="150" rx="14" fill="url(#sheen)"/>
-                <path d="M0 34h58" stroke="#56738f" stroke-width="6" stroke-linecap="round"/><path d="M0 48h40" stroke="#c8d2dc" stroke-width="6" stroke-linecap="round"/><path d="M0 62h50" stroke="#c8d2dc" stroke-width="6" stroke-linecap="round"/>
+                <path d="M0 34h58" stroke="#5b3fd9" stroke-width="6" stroke-linecap="round"/><path d="M0 48h40" stroke="#fff" stroke-opacity="0.8" stroke-width="6" stroke-linecap="round"/><path d="M0 62h50" stroke="#fff" stroke-opacity="0.8" stroke-width="6" stroke-linecap="round"/>
             </g>
         </g>
     </g>
     <g transform="translate(220 178)">
         <g class="float-2">
             <rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(10 18) matrix(1 .5 -1 .5 0 0)" fill="#000" opacity="0.18" filter="url(#blur)"/>
-            <rect x="-141.8" y="0" width="141.8" height="8" fill="#bbc8d4"/>
-            <rect x="0" y="0" width="141.8" height="8" fill="#a1b4c6"/>
-            <rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#bbc8d4"/>
-            <g clip-path="url(#right)"><rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#a1b4c6"/></g>
+            <rect x="-141.8" y="0" width="141.8" height="8" fill="#ffb6d5"/>
+            <rect x="0" y="0" width="141.8" height="8" fill="#f396bf"/>
+            <rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#ffb6d5"/>
+            <g clip-path="url(#right)"><rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#f396bf"/></g>
             <g transform="matrix(1 .5 -1 .5 0 0)">
-                <rect x="-75" y="-75" width="150" height="150" rx="14" fill="#e7eaed" stroke="#abbccb" stroke-width="1.25"/>
+                <rect x="-75" y="-75" width="150" height="150" rx="14" fill="#ffdcec" stroke="#f2bcd4" stroke-width="1.25"/>
                 <rect x="-75" y="-75" width="150" height="150" rx="14" fill="url(#sheen)"/>
-                <path d="M0 34h40" stroke="#56738f" stroke-width="6" stroke-linecap="round"/><path d="M0 48h60" stroke="#c8d2dc" stroke-width="6" stroke-linecap="round"/><path d="M0 62h30" stroke="#c8d2dc" stroke-width="6" stroke-linecap="round"/>
+                <path d="M0 34h40" stroke="#c2185b" stroke-width="6" stroke-linecap="round"/><path d="M0 48h60" stroke="#fff" stroke-opacity="0.8" stroke-width="6" stroke-linecap="round"/><path d="M0 62h30" stroke="#fff" stroke-opacity="0.8" stroke-width="6" stroke-linecap="round"/>
             </g>
         </g>
     </g>
     <g transform="translate(220 126)">
         <g class="float">
             <rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(10 18) matrix(1 .5 -1 .5 0 0)" fill="#000" opacity="0.18" filter="url(#blur)"/>
-            <rect x="-141.8" y="0" width="141.8" height="8" fill="#d0d8e0"/>
-            <rect x="0" y="0" width="141.8" height="8" fill="#b5c4d1"/>
-            <rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#d0d8e0"/>
-            <g clip-path="url(#right)"><rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#b5c4d1"/></g>
+            <rect x="-141.8" y="0" width="141.8" height="8" fill="#ddd4ff"/>
+            <rect x="0" y="0" width="141.8" height="8" fill="#c6b8fb"/>
+            <rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#ddd4ff"/>
+            <g clip-path="url(#right)"><rect x="-75" y="-75" width="150" height="150" rx="14" transform="translate(0 8) matrix(1 .5 -1 .5 0 0)" fill="#c6b8fb"/></g>
             <g transform="matrix(1 .5 -1 .5 0 0)">
-                <rect x="-75" y="-75" width="150" height="150" rx="14" fill="#fbfaf8" stroke="#abbccb" stroke-width="1.25"/>
+                <rect x="-75" y="-75" width="150" height="150" rx="14" fill="#fdfcff" stroke="#d6ccf5" stroke-width="1.25"/>
                 <rect x="-75" y="-75" width="150" height="150" rx="14" fill="url(#sheen)"/>
-                <g fill="#56738f"><rect x="-44" y="-44" width="40" height="40" rx="10"/><rect x="4" y="-44" width="40" height="40" rx="10" opacity=".4"/><rect x="-44" y="4" width="40" height="40" rx="10" opacity=".4"/><rect x="4" y="4" width="40" height="40" rx="10"/></g>
+                <g fill="url(#brand)"><rect x="-44" y="-44" width="40" height="40" rx="10"/><rect x="4" y="-44" width="40" height="40" rx="10" opacity=".35"/><rect x="-44" y="4" width="40" height="40" rx="10" opacity=".35"/><rect x="4" y="4" width="40" height="40" rx="10"/></g>
             </g>
         </g>
     </g>
