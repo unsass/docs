@@ -311,7 +311,7 @@ export default defineConfig({
             }
         ],
         footer: {
-            message: 'Released under the MIT License.',
+            message: 'Developed with love.',
             copyright: `Copyright © 2022-${new Date().getFullYear()} <a href="https://frontfactory.dev" target="_blank">Front Factory</a> - <a href="https://damev.in" target="_blank">Boris Damevin</a>.`
         }
     }
