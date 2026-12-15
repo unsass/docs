@@ -5,7 +5,7 @@ description: "Get started with @unsass/rem: convert pixel values to rem units ag
 
 # Rem
 
-`@unsass/rem` provides a consistent way to express CSS lengths in `rem`, converting from pixels against a single,
+`@unsass/rem` is a Sass toolkit for expressing CSS lengths in `rem`, converting from pixels against a single,
 configurable baseline.
 
 Unlike `em`, `rem` always resolves against the document root, so conversions need no per-call context — just one
@@ -32,8 +32,8 @@ pnpm add @unsass/rem
 :::
 
 ::: warning Requirement
-Rem builds on [`@unsass/css`](/css/getting-started) (installed automatically), which relies on the modern Sass `if()`
-syntax, so a Dart Sass compiler **`>= 1.95.0`** is required.
+Rem builds on [`@unsass/css`](/css/getting-started) and `@sass-collective/strip-unit` (installed automatically) and
+relies on the modern Sass `if()` syntax through `@unsass/css`, so a Dart Sass compiler **`>= 1.95.0`** is required.
 :::
 
 ## Basic usage

@@ -8,6 +8,9 @@ description: "Get started with @unsass/var: create var() CSS functions with an o
 `@unsass/var` is a Sass toolkit for working with the `var()` CSS function. Create `var()` calls with an optional
 fallback, then read their name and fallback back so custom-property logic stays readable and consistent.
 
+Names are normalized for you: the `--` prefix is added when missing, so `"primary-color"` and `"--primary-color"`
+produce the same `var()` call.
+
 > Repository: [github.com/unsass/unsass/tree/main/packages/var](https://github.com/unsass/unsass/tree/main/packages/var)
 
 ## Install

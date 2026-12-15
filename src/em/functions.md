@@ -5,7 +5,8 @@ description: "Reference for @unsass/em: the convert() function for context-relat
 
 # Functions
 
-Accessed through the `em` namespace (`@use "@unsass/em"`).
+Accessed through the `em` namespace (`@use "@unsass/em"`). Every conversion takes an explicit context as its last
+argument.
 
 ## `convert($values...)`
 

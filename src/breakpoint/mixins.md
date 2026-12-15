@@ -5,7 +5,8 @@ description: "Reference for @unsass/breakpoint mixins: up, down, only, between a
 
 # Mixins
 
-Accessed through the `breakpoint` namespace (`@use "@unsass/breakpoint"`).
+Accessed through the `breakpoint` namespace (`@use "@unsass/breakpoint"`). Tokens come from the configured
+[`$screens`](/breakpoint/configuration).
 
 ::: warning
 `up()`, `down()`, `only()` and `between()` raise an `@error` when a token doesn't exist, listing the available

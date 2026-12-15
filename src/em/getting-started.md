@@ -5,8 +5,8 @@ description: "Get started with @unsass/em: convert pixel values to context-relat
 
 # Em
 
-`@unsass/em` provides a consistent way to express CSS lengths in `em`, converting from pixels against an explicit
-context value.
+`@unsass/em` is a Sass toolkit for expressing CSS lengths in `em`, converting from pixels against an explicit context
+value.
 
 Because `em` is relative to the font size of the current element (or its parent), every conversion takes a
 **context** — the pixel value that `1em` should represent.
@@ -32,8 +32,8 @@ pnpm add @unsass/em
 :::
 
 ::: warning Requirement
-Em builds on [`@unsass/css`](/css/getting-started) (installed automatically), which relies on the modern Sass `if()`
-syntax, so a Dart Sass compiler **`>= 1.95.0`** is required.
+Em builds on [`@unsass/css`](/css/getting-started) and `@sass-collective/strip-unit` (installed automatically) and
+relies on the modern Sass `if()` syntax through `@unsass/css`, so a Dart Sass compiler **`>= 1.95.0`** is required.
 :::
 
 ## Basic usage

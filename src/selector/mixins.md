@@ -5,7 +5,8 @@ description: "Reference for @unsass/selector mixins: create() for prefixed, suff
 
 # Mixins
 
-Accessed through the `selector` namespace (`@use "@unsass/selector"`).
+Accessed through the `selector` namespace (`@use "@unsass/selector"`). Selector fragments are built with the
+[functions](/selector/functions).
 
 ## `create($selector, $scope, $separator, $suffix, $pseudo-class, $pseudo-element, $root)`
 
@@ -109,6 +110,26 @@ A scope starting with a digit (like `2xl`) is escaped automatically: `create("fo
 `.\32 xl\:foo`.
 :::
 
+### Custom separator
+
+::: code-group
+
+```scss [SCSS]
+@use "@unsass/selector";
+
+@include selector.create("foo", "md", "@") {
+    color: darkcyan;
+}
+```
+
+```css [CSS]
+.md\@foo {
+    color: darkcyan;
+}
+```
+
+:::
+
 ### Pseudo-class
 
 ::: code-group
@@ -151,6 +172,31 @@ A scope starting with a digit (like `2xl`) is escaped automatically: `create("fo
 
 ::: warning
 A `$suffix` cannot be combined with a `$pseudo-class` or `$pseudo-element` — doing so raises a compile-time error.
+Pass either a `$pseudo-class` or a `$pseudo-element`, not both: when both are set, the pseudo-element is ignored.
+:::
+
+### At root
+
+Set `$root` to emit the selector at the stylesheet root, whatever the nesting.
+
+::: code-group
+
+```scss [SCSS]
+@use "@unsass/selector";
+
+.parent {
+    @include selector.create("foo", $root: true) {
+        color: darkcyan;
+    }
+}
+```
+
+```css [CSS]
+.foo {
+    color: darkcyan;
+}
+```
+
 :::
 
 ## `media($query)`

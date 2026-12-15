@@ -34,7 +34,7 @@ hero:
 features:
   - icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><text x="12" y="16.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" font-weight="600" fill="currentColor" stroke="none">&lt;-&gt;</text></svg>'
     title: Breakpoint
-    details: Centralize named breakpoints and apply them with composable min, max, only and between mixins.
+    details: Centralize named breakpoints and apply them with composable up, down, only and between mixins.
     link: /breakpoint/getting-started
     linkText: Read the docs
   - icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><text x="12" y="16.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" font-weight="600" fill="currentColor" stroke="none">{;}</text></svg>'

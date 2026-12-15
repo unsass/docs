@@ -22,8 +22,10 @@ versions independently, and emits plain, standard CSS — so you install only wh
 | **[@unsass/var](/var/getting-started)**               | Creating and reading `var()` CSS functions.                   |
 
 Packages stay independent, but a few build on one another: `@unsass/em` and `@unsass/rem` use
-`@unsass/css` for their `declaration()` mixin, `@unsass/selector` uses `@unsass/string` and `@unsass/types`,
-`@unsass/string` uses `@unsass/types`, and `@unsass/var` uses `@unsass/string`. Such dependencies are installed automatically — you never add them by hand.
+`@unsass/css` for their `declaration()` mixin (plus `@sass-collective/strip-unit`), `@unsass/css` uses
+`@unsass/utilities`, `@unsass/selector` uses `@unsass/string` and `@unsass/types`, `@unsass/string` uses
+`@unsass/types`, and `@unsass/var` uses `@unsass/string`. Such dependencies are installed automatically — you never
+add them by hand.
 
 ## Principles
 

@@ -5,7 +5,8 @@ description: "Reference for @unsass/var functions: create, create-name, name, fa
 
 # Functions
 
-Accessed through the `var` namespace (`@use "@unsass/var"`).
+Accessed through the `var` namespace (`@use "@unsass/var"`). These helpers build `var()` CSS functions and read their
+name and fallback back.
 
 ## `create($name, $fallback)`
 

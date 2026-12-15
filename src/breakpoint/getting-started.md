@@ -5,7 +5,7 @@ description: "Get started with @unsass/breakpoint: centralized, composable respo
 
 # Breakpoint
 
-`@unsass/breakpoint` is a small, dependency-free Sass toolkit for managing responsive breakpoints. Define named
+`@unsass/breakpoint` is a Sass toolkit for managing responsive breakpoints. Define named
 breakpoints centrally and apply them with concise, composable mixins so media-query logic stays readable and
 consistent.
 

@@ -5,8 +5,11 @@ description: "Get started with @unsass/css: Sass mixins for CSS declarations and
 
 # CSS
 
-`@unsass/css` is a set of Sass mixins for emitting CSS declarations and selectors consistently — with built-in
-support for defining and consuming CSS custom properties.
+`@unsass/css` is a Sass toolkit for emitting CSS declarations and selectors consistently — with built-in support for
+defining and consuming CSS custom properties.
+
+Its `@unsass/css/custom-properties` module builds custom-property references, so the same `declaration()` mixin can
+define a variable or read it back as `var()`.
 
 > Repository: [github.com/unsass/css](https://github.com/unsass/css)
 
@@ -29,7 +32,8 @@ pnpm add @unsass/css
 :::
 
 ::: warning Requirement
-CSS relies on the modern Sass `if()` syntax, so a Dart Sass compiler **`>= 1.95.0`** is required.
+CSS builds on `@unsass/utilities` (installed automatically) and relies on the modern Sass `if()` syntax, so a Dart
+Sass compiler **`>= 1.95.0`** is required.
 :::
 
 ## Basic usage

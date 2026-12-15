@@ -5,7 +5,7 @@ description: "Reference for @unsass/em: the declaration() mixin that emits em-co
 
 # Mixins
 
-Accessed through the `em` namespace (`@use "@unsass/em"`).
+Accessed through the `em` namespace (`@use "@unsass/em"`). Every conversion takes an explicit context.
 
 ## `declaration($property, $value, $context, $important)`
 
