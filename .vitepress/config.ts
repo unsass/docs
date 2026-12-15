@@ -1,7 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { defineConfig } from 'vitepress';
-import baseConfig from '@frontfactory/vitepress-theme/config';
+import baseConfig, { ffTransformPageData } from '@frontfactory/vitepress-theme/config';
 
 const description = 'A suite of small, dependency-free Sass utilities. Install only what you need.';
 const hostname = 'https://unsass.dev';
@@ -132,7 +132,7 @@ export default defineConfig({
             ? [['link', { rel: 'preload', href: font, as: 'font', type: 'font/woff2', crossorigin: '' }]]
             : [];
     },
-    transformPageData(pageData) {
+    transformPageData(pageData, ctx) {
         const path = pageData.relativePath
             .replace(/index\.md$/, '')
             .replace(/\.md$/, '');
@@ -191,6 +191,9 @@ export default defineConfig({
             ['meta', { name: 'twitter:title', content: title }],
             ['meta', { name: 'twitter:description', content: desc }]
         );
+
+        // Overriding the hook drops the theme's own: call it so "Copy as Markdown" gets the source.
+        return ffTransformPageData(pageData, ctx);
     },
     themeConfig: {
         logo: {
@@ -201,6 +204,7 @@ export default defineConfig({
         outline: [2, 3],
         ff: {
             navOrder: 'menu-first',
+            pageActions: true,
             meta: {
                 readingTime: false,
                 lastUpdated: false
